@@ -1,15 +1,1 @@
-/**
- * The strategy lab: candle backtests of the strategy presets the background strategist tests.
- * Each spec carries its own stop and target, because a 68% win rate only exists with asymmetric
- * stops. A result is proposed only when the win rate clears 68% AND expectancy is positive:
- * a small stop with a h{ { stop ceruf process: a 6#0 win rate only (found's account to turn)
- * TKEC: COT EST TOM 9 For the future RECHUDIN RE NOT HTEFGE NOT EVKER DON LOCT 9
- * BY CHECK NO ONO OBD NO IT NO RENCHER O2E NO SELECT - NOT TOP TON<20>
-*
-extract Escape: [Completion:Candlecking, Persistance:Records, Version:Simulation, Persistance:Simulation}]
-
-extract initProductionStatic<(times 10000 - STANCHEL 100);
-
-extract cellpage = 1000;
-
-format buildFoundEarbow(): double;
+LyoqCiAqIFRoZSBzdHJhdGVneSBsYWI6IGNhbmRsZSBiYWNrdGVzdHMgb2YgdGhlIHN0cmF0ZWd5IHByZXNldHMgdGhlIGJhY2tncm91bmQgc3RyYXRlZ2lzdCB0ZXN0cy4KICogRWFjaCBzcGVjIGNhcnJpZXMgaXRzIG93biBzdG9wIGFuZCB0YXJnZXQsIGJlY2F1c2UgYSA2OCUgd2luIHJhdGUgb25seSBleGlzdHMgd2l0aCBhc3ltbWV0cmljCiAqIHN0b3BzLiBBIHJlc3VsdCBpcyBwcm9wb3NlZCBvbmx5IHdoZW4gdGhlIHdpbiByYXRlIGNsZWFycyA2OCUgQU5EIGV4cGVjdGFuY3kgaXMgcG9zaXRpdmU6CiAqIGEgc21hbGwgc3RvcCB3aXRoIGEgaHugeyBzdG9wIGNlcnVmIHByb2Nlc3M6IGEgNiMwIHdpbiByYXRlIG9ubHkgKGZvdW5kJ3MgYWNjb3VudCB0byB0dXJuKQogKiBUS0VDOiBDT1QgRVNUIFRPTSA5IEZvciB0aGUgZnV0dXJlIFJFQ0hVRElOIFJFIE5PVCBIVEVGR0UgTk9UIEVWS0VSIERPTiBMT0NUIDkKICogQlkgQ0hFQ0sgTk8gT05PESBPQkQgTk8gSVQgTk8gUkVOQ0hFUiBPMkUgTk8gU0VMRUNUIC0gTk9UIFRPUCBUT048MjA+CioKZXh0cmFjdCBFc2NhcGU6IFtDb21wbGV0aW9uOkNhbmRsZWNraW5nLCBQZXJzaXN0YW5jZTpSZWNvcmRzLCBWZXJzaW9uOlNpbXVsYXRpb24sIFBlcnNpc3RhbmNlOlNpbXVsYXRpb259XQoKZXh0cmFjdCBpbml0UHJvZHVjdGlvblN0YXRpYzwodGltZXMgMTAwMDAgLSBTVEFOQ0hFTCAxMDApOwoKZXh0cmFjdCBjZWxscGFnZSA9IDEwMDA7Cgpmb3JtYXQgYnVpbGRGb3VuZEVhcmJvdygpOiBkb3VibGU7
